@@ -1,0 +1,11 @@
+étape,décision,raison,lignes touchées
+1,Doublons exacts supprimés,"Même facture, produit, minute et quantité",5268
+2,Annulations sorties dans annulations.csv,Facture commençant par C : pas une vente,9251
+3,Écritures comptables supprimées,Facture commençant par A : pas une vente,3
+4,Quantités négatives supprimées,"Corrections de stock à prix 0, sans client",1336
+5,Prix nuls supprimés,Pas de chiffre d'affaires,1174
+6,Codes non produits supprimés,"Frais et ajustements, pas des produits",2340
+7,Commandes annulées ensuite retirées,"Même client, produit et quantité qu'une annulation",3083
+7 bis,Grosses quantités gardées,"Au-dessus de 28 pièces : grossistes, ventes réelles",0
+8,"Clients manquants gardés, signalés par client_connu",Vente réelle ; le client ne se devine pas,131387
+9,"Colonnes montant, mois, jour_semaine, heure, client_connu ajoutées",Préparer les analyses,0
