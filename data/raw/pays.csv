@@ -1,0 +1,39 @@
+pays,pays_fr,continent,membre_ue_2011
+United Kingdom,Royaume-Uni,Europe,oui
+Germany,Allemagne,Europe,oui
+France,France,Europe,oui
+EIRE,Irlande,Europe,oui
+Spain,Espagne,Europe,oui
+Netherlands,Pays-Bas,Europe,oui
+Belgium,Belgique,Europe,oui
+Switzerland,Suisse,Europe,non
+Portugal,Portugal,Europe,oui
+Australia,Australie,Océanie,non
+Norway,Norvège,Europe,non
+Italy,Italie,Europe,oui
+Channel Islands,Îles Anglo-Normandes,Europe,non
+Finland,Finlande,Europe,oui
+Cyprus,Chypre,Europe,oui
+Sweden,Suède,Europe,oui
+Unspecified,Non précisé,Inconnu,inconnu
+Austria,Autriche,Europe,oui
+Denmark,Danemark,Europe,oui
+Japan,Japon,Asie,non
+Poland,Pologne,Europe,oui
+Israel,Israël,Asie,non
+USA,États-Unis,Amérique,non
+Hong Kong,Hong Kong,Asie,non
+Singapore,Singapour,Asie,non
+Iceland,Islande,Europe,non
+Canada,Canada,Amérique,non
+Greece,Grèce,Europe,oui
+Malta,Malte,Europe,oui
+United Arab Emirates,Émirats arabes unis,Asie,non
+European Community,Communauté européenne,Europe,inconnu
+RSA,Afrique du Sud,Afrique,non
+Lebanon,Liban,Asie,non
+Lithuania,Lituanie,Europe,oui
+Brazil,Brésil,Amérique,non
+Czech Republic,République tchèque,Europe,oui
+Bahrain,Bahreïn,Asie,non
+Saudi Arabia,Arabie saoudite,Asie,non

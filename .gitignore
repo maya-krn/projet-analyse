@@ -1,0 +1,16 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données trop lourdes pour Git (voir README)
+data/raw/data.csv
+data/raw/data.zip
+data/processed/ventes_propres.csv
+data/processed/annulations.csv
+
+# Système
+.DS_Store
+Thumbs.db
+.vscode/
